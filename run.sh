@@ -39,8 +39,10 @@ done
 # Give servers a moment to start listening
 sleep 3
 
+# Open 3001, then 3002, then 3003 in sequence
 for url in "${URLS[@]}"; do
   open_url "$url"
+  sleep 1
 done
 
 # Keep the script running while background npm processes are active
