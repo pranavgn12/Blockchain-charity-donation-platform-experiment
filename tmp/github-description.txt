@@ -1,1 +1,0 @@
-"An educational three-node blockchain platform for transparent charity campaigns, signed donations, proof-based voting, fund release, refunds, mining, chain validation, and peer recovery."
