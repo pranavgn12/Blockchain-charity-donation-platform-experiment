@@ -141,7 +141,3 @@ Do not use this project to hold real funds or authenticate real users.
 The audit report documents the tested workflows, fixes, and known limitations. It includes checks for chain integrity, campaign rules, equal-height forks, tampering, resynchronization, majority-corruption recovery, and three-node integration.
 
 See [AUDIT_REPORT.md](AUDIT_REPORT.md) for details.
-
-## License
-
-No license is currently included. Add a license before reuse or redistribution if intended for public use.
